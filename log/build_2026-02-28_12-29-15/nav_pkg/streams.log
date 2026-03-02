@@ -1,0 +1,28 @@
+[1.271s] Invoking command in '/home/argo/Downloads/robot_ws/build/nav_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/nav_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/nav_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/nav_pkg/build --no-deps symlink_data
+[1.627s] running develop
+[1.865s] running egg_info
+[1.865s] creating nav_pkg.egg-info
+[1.886s] writing nav_pkg.egg-info/PKG-INFO
+[1.886s] writing dependency_links to nav_pkg.egg-info/dependency_links.txt
+[1.886s] writing requirements to nav_pkg.egg-info/requires.txt
+[1.889s] writing top-level names to nav_pkg.egg-info/top_level.txt
+[1.889s] writing manifest file 'nav_pkg.egg-info/SOURCES.txt'
+[1.929s] reading manifest file 'nav_pkg.egg-info/SOURCES.txt'
+[1.929s] writing manifest file 'nav_pkg.egg-info/SOURCES.txt'
+[1.952s] running build_ext
+[1.952s] Creating /home/argo/Downloads/robot_ws/install/nav_pkg/lib/python3.12/site-packages/nav-pkg.egg-link (link to .)
+[1.952s] 
+[1.952s] Installed /home/argo/Downloads/robot_ws/build/nav_pkg
+[1.953s] running symlink_data
+[1.953s] creating /home/argo/Downloads/robot_ws/install/nav_pkg/share/ament_index
+[1.953s] creating /home/argo/Downloads/robot_ws/install/nav_pkg/share/ament_index/resource_index
+[1.953s] creating /home/argo/Downloads/robot_ws/install/nav_pkg/share/ament_index/resource_index/packages
+[1.954s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/resource/nav_pkg -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/ament_index/resource_index/packages
+[1.954s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/package.xml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg
+[1.954s] creating /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/launch
+[1.954s] creating /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+[1.954s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/output.json -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+[1.956s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/params that work on real robot.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+[1.956s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/nav2_params_real.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+[1.956s] symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/nav2_params_sim.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+[2.008s] Invoked command in '/home/argo/Downloads/robot_ws/build/nav_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/nav_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/nav_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/nav_pkg/build --no-deps symlink_data

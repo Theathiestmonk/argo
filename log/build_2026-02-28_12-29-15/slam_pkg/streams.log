@@ -1,0 +1,29 @@
+[1.093s] Invoking command in '/home/argo/Downloads/robot_ws/build/slam_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/slam_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/slam_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/slam_pkg/build --no-deps symlink_data
+[1.551s] running develop
+[1.788s] running egg_info
+[1.788s] creating slam_pkg.egg-info
+[1.810s] writing slam_pkg.egg-info/PKG-INFO
+[1.811s] writing dependency_links to slam_pkg.egg-info/dependency_links.txt
+[1.811s] writing requirements to slam_pkg.egg-info/requires.txt
+[1.811s] writing top-level names to slam_pkg.egg-info/top_level.txt
+[1.811s] writing manifest file 'slam_pkg.egg-info/SOURCES.txt'
+[1.858s] reading manifest file 'slam_pkg.egg-info/SOURCES.txt'
+[1.858s] writing manifest file 'slam_pkg.egg-info/SOURCES.txt'
+[1.882s] running build_ext
+[1.882s] Creating /home/argo/Downloads/robot_ws/install/slam_pkg/lib/python3.12/site-packages/slam-pkg.egg-link (link to .)
+[1.883s] 
+[1.884s] Installed /home/argo/Downloads/robot_ws/build/slam_pkg
+[1.884s] running symlink_data
+[1.884s] creating /home/argo/Downloads/robot_ws/install/slam_pkg/share/ament_index
+[1.884s] creating /home/argo/Downloads/robot_ws/install/slam_pkg/share/ament_index/resource_index
+[1.884s] creating /home/argo/Downloads/robot_ws/install/slam_pkg/share/ament_index/resource_index/packages
+[1.884s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/resource/slam_pkg -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/ament_index/resource_index/packages
+[1.886s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/package.xml -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg
+[1.886s] creating /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/launch
+[1.886s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/launch/slam_sim.launch.py -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/launch
+[1.887s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/launch/localization_launch.py -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/launch
+[1.887s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/launch/slam_real.launch.py -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/launch
+[1.887s] creating /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/config
+[1.888s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/config/mapper_params_online_async.yaml -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/config
+[1.888s] symbolically linking /home/argo/Downloads/robot_ws/build/slam_pkg/config/mapper_params_localization.yaml -> /home/argo/Downloads/robot_ws/install/slam_pkg/share/slam_pkg/config
+[1.954s] Invoked command in '/home/argo/Downloads/robot_ws/build/slam_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/slam_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/slam_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/slam_pkg/build --no-deps symlink_data

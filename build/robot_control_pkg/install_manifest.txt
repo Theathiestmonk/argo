@@ -1,0 +1,3 @@
+/home/argo/Downloads/robot_ws/install/robot_control_pkg/lib/librobot_control_pkg.so
+/home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/export_robot_control_pkgExport.cmake
+/home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/export_robot_control_pkgExport-noconfig.cmake

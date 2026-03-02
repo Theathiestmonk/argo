@@ -1,0 +1,50 @@
+[1.524s] Invoking command in '/home/argo/Downloads/robot_ws/build/simulation_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/simulation_pkg/build --no-deps symlink_data
+[2.093s] running develop
+[2.529s] running egg_info
+[2.529s] creating simulation_pkg.egg-info
+[2.556s] writing simulation_pkg.egg-info/PKG-INFO
+[2.556s] writing dependency_links to simulation_pkg.egg-info/dependency_links.txt
+[2.556s] writing requirements to simulation_pkg.egg-info/requires.txt
+[2.556s] writing top-level names to simulation_pkg.egg-info/top_level.txt
+[2.556s] writing manifest file 'simulation_pkg.egg-info/SOURCES.txt'
+[2.615s] reading manifest file 'simulation_pkg.egg-info/SOURCES.txt'
+[2.616s] writing manifest file 'simulation_pkg.egg-info/SOURCES.txt'
+[2.648s] running build_ext
+[2.649s] Creating /home/argo/Downloads/robot_ws/install/simulation_pkg/lib/python3.12/site-packages/simulation-pkg.egg-link (link to .)
+[2.649s] 
+[2.649s] Installed /home/argo/Downloads/robot_ws/build/simulation_pkg
+[2.649s] running symlink_data
+[2.649s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/ament_index
+[2.649s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/ament_index/resource_index
+[2.649s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/ament_index/resource_index/packages
+[2.649s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/resource/simulation_pkg -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/ament_index/resource_index/packages
+[2.649s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/package.xml -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg
+[2.651s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/launch
+[2.651s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/launch/rsp_launch.py -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/launch
+[2.652s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/launch/gaz_sim_launch.py -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/launch
+[2.652s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.652s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/rear_caster_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.652s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/lidar_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.652s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/right_wheel_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/base_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/front_caster_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/models/left_wheel_link.STL -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/models
+[2.653s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/ros2_control.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/gazebo_references.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/robot_core.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/robot_urdf.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.653s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/lidar.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/description/gazebo_control.xacro -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/description
+[2.654s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/worlds
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/worlds/simple_sim_world.sdf -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/worlds
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/worlds/sim_world.sdf -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/worlds
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/worlds/industrial-warehouse.sdf -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/worlds
+[2.654s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/params
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/params/ros_gz_bridge.yaml -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/params
+[2.654s] creating /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/config
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/config/view_bot.rviz -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/config
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/config/sim_view.rviz -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/config
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/config/twist_mux.yaml -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/config
+[2.654s] symbolically linking /home/argo/Downloads/robot_ws/build/simulation_pkg/config/robot_controllers.yaml -> /home/argo/Downloads/robot_ws/install/simulation_pkg/share/simulation_pkg/config
+[2.728s] Invoked command in '/home/argo/Downloads/robot_ws/build/simulation_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/simulation_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/simulation_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/simulation_pkg/build --no-deps symlink_data

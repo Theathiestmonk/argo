@@ -1,0 +1,104 @@
+[0.253s] Invoking command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/argo/Downloads/robot_ws/src/robot_control_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/argo/Downloads/robot_ws/install/robot_control_pkg
+[0.528s] -- The CXX compiler identification is GNU 13.3.0
+[0.569s] -- Detecting CXX compiler ABI info
+[0.778s] -- Detecting CXX compiler ABI info - done
+[0.796s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.798s] -- Detecting CXX compile features
+[0.800s] -- Detecting CXX compile features - done
+[0.814s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.127s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.308s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.391s] -- Found hardware_interface: 4.42.2 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[1.497s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.535s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.592s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.662s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.283s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.409s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.415s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.464s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.556s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.570s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.604s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.612s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.638s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.670s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.367s] -- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[3.730s] -- Configuring done (3.5s)
+[3.846s] -- Generating done (0.1s)
+[3.866s] -- Build files have been written to: /home/argo/Downloads/robot_ws/build/robot_control_pkg
+[3.917s] Invoked command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/argo/Downloads/robot_ws/src/robot_control_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/argo/Downloads/robot_ws/install/robot_control_pkg
+[3.919s] Invoking command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/argo/Downloads/robot_ws/build/robot_control_pkg -- -j4 -l4
+[4.083s] [ 50%] [32mBuilding CXX object CMakeFiles/robot_control_pkg.dir/hardware/diffbot_system.cpp.o[0m
+[9.663s] [01m[K/home/argo/Downloads/robot_ws/src/robot_control_pkg/hardware/diffbot_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn robot_control_pkg::RobotControlHardware::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[9.663s] [01m[K/home/argo/Downloads/robot_ws/src/robot_control_pkg/hardware/diffbot_system.cpp:33:49:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::HardwareComponentInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[9.663s]    33 | [01;35m[K::on_init(info)[m[K !=
+[9.663s]       | [01;35m[K~~~~~~~~~^~~~~~[m[K
+[9.663s] 
+[9.663s] In file included from [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:18[m[K,
+[9.663s]                  from [01m[K/home/argo/Downloads/robot_ws/src/robot_control_pkg/hardware/include/robot_control_pkg/diffbot_system.hpp:24[m[K,
+[9.663s]                  from [01m[K/home/argo/Downloads/robot_ws/src/robot_control_pkg/hardware/diffbot_system.cpp:15[m[K:
+[9.663s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/hardware_component_interface.hpp:140:26:[m[K [01;36m[Knote: [m[Kdeclared here
+[9.663s]   140 | Return [01;36m[Kon_init[m[K(const HardwareInfo & hardware_info);
+[9.663s]       |        [01;36m[K^~~~~~~[m[K
+[9.663s] 
+[12.021s] [100%] [32m[1mLinking CXX shared library librobot_control_pkg.so[0m
+[12.637s] [100%] Built target robot_control_pkg
+[12.660s] Invoked command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/argo/Downloads/robot_ws/build/robot_control_pkg -- -j4 -l4
+[12.679s] Invoking command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/argo/Downloads/robot_ws/build/robot_control_pkg
+[12.699s] -- Install configuration: ""
+[12.699s] -- Execute custom install script
+[12.699s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg//robot_control_pkg.xml
+[12.726s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/include/robot_control_pkg/robot_control_pkg/arduino_comms.hpp
+[12.752s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/include/robot_control_pkg/robot_control_pkg/diffbot_system.hpp
+[12.775s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/include/robot_control_pkg/robot_control_pkg/visibility_control.h
+[12.807s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/include/robot_control_pkg/robot_control_pkg/wheel.hpp
+[12.830s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/urdf/diffbot.urdf.xacro
+[12.853s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/urdf/diffbot_description.urdf.xacro
+[12.873s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/base_link.STL
+[12.892s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/front_caster_link.STL
+[12.912s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/left_wheel_link.STL
+[12.931s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/lidar_link.STL
+[12.951s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/rear_caster_link.STL
+[12.967s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/models/right_wheel_link.STL
+[12.978s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/ros2_control/diffbot.ros2_control.xacro
+[12.989s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/launch/diffbot.launch.py
+[13.000s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/launch/joystick.launch.py
+[13.016s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/launch/real_robot_launch.py
+[13.037s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/config/diffbot_controllers.yaml
+[13.061s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/config/joystick.yaml
+[13.080s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/config/twist_mux.yaml
+[13.102s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/base_link.STL
+[13.128s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/front_caster_link.STL
+[13.173s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/left_wheel_link.STL
+[13.192s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/lidar_link.STL
+[13.216s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/rear_caster_link.STL
+[13.246s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/models/right_wheel_link.STL
+[13.265s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/ros2_control/diffbot.ros2_control.xacro
+[13.290s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/urdf/diffbot.urdf.xacro
+[13.308s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/description/urdf/diffbot_description.urdf.xacro
+[13.330s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/library_path.sh
+[13.350s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/library_path.dsv
+[13.369s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/ament_index/resource_index/package_run_dependencies/robot_control_pkg
+[13.391s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/ament_index/resource_index/parent_prefix_path/robot_control_pkg
+[13.411s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/ament_prefix_path.sh
+[13.426s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/ament_prefix_path.dsv
+[13.448s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/path.sh
+[13.477s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/environment/path.dsv
+[13.503s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/local_setup.bash
+[13.534s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/local_setup.sh
+[13.561s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/local_setup.zsh
+[13.582s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/local_setup.dsv
+[13.608s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/package.dsv
+[13.627s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/ament_index/resource_index/packages/robot_control_pkg
+[13.647s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/robot_control_pkg
+[13.670s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[13.691s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[13.704s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/robot_control_pkgConfig.cmake
+[13.725s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/robot_control_pkgConfig-version.cmake
+[13.748s] -- Symlinking: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/package.xml
+[13.762s] -- Installing: /home/argo/Downloads/robot_ws/install/robot_control_pkg/lib/librobot_control_pkg.so
+[13.763s] -- Set non-toolchain portion of runtime path of "/home/argo/Downloads/robot_ws/install/robot_control_pkg/lib/librobot_control_pkg.so" to ""
+[13.763s] -- Installing: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/export_robot_control_pkgExport.cmake
+[13.763s] -- Installing: /home/argo/Downloads/robot_ws/install/robot_control_pkg/share/robot_control_pkg/cmake/export_robot_control_pkgExport-noconfig.cmake
+[13.772s] Invoked command in '/home/argo/Downloads/robot_ws/build/robot_control_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/argo/Downloads/robot_ws/install/twist_stamper:/home/argo/Downloads/robot_ws/install/slam_pkg:/home/argo/Downloads/robot_ws/install/simulation_pkg:/home/argo/Downloads/robot_ws/install/nav_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/argo/Downloads/robot_ws/build/robot_control_pkg
