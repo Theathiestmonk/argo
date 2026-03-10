@@ -1,0 +1,23 @@
+running develop
+running egg_info
+writing nav_pkg.egg-info/PKG-INFO
+writing dependency_links to nav_pkg.egg-info/dependency_links.txt
+writing requirements to nav_pkg.egg-info/requires.txt
+writing top-level names to nav_pkg.egg-info/top_level.txt
+reading manifest file 'nav_pkg.egg-info/SOURCES.txt'
+writing manifest file 'nav_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/argo/Downloads/robot_ws/install/nav_pkg/lib/python3.12/site-packages/nav-pkg.egg-link (link to .)
+
+Installed /home/argo/Downloads/robot_ws/build/nav_pkg
+running symlink_data
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/resource/nav_pkg -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/package.xml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/launch/localization_launch_sim.py -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/launch
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/launch/navigation_launch_sim.py -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/launch
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/launch/localization_launch_real.py -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/launch
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/launch/navigation_launch_real.py -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/launch
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/output.json -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/params that work on real robot.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/nav2_params_real.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config
+symbolically linking /home/argo/Downloads/robot_ws/build/nav_pkg/config/nav2_params_sim.yaml -> /home/argo/Downloads/robot_ws/install/nav_pkg/share/nav_pkg/config

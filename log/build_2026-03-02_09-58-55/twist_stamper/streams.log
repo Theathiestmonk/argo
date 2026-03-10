@@ -1,0 +1,18 @@
+[0.871s] Invoking command in '/home/argo/Downloads/robot_ws/build/twist_stamper': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/twist_stamper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/twist_stamper/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/twist_stamper/build --no-deps symlink_data
+[1.259s] running develop
+[1.485s] running egg_info
+[1.506s] writing twist_stamper.egg-info/PKG-INFO
+[1.506s] writing dependency_links to twist_stamper.egg-info/dependency_links.txt
+[1.506s] writing entry points to twist_stamper.egg-info/entry_points.txt
+[1.506s] writing requirements to twist_stamper.egg-info/requires.txt
+[1.507s] writing top-level names to twist_stamper.egg-info/top_level.txt
+[1.549s] reading manifest file 'twist_stamper.egg-info/SOURCES.txt'
+[1.549s] writing manifest file 'twist_stamper.egg-info/SOURCES.txt'
+[1.572s] running build_ext
+[1.572s] Creating /home/argo/Downloads/robot_ws/install/twist_stamper/lib/python3.12/site-packages/twist-stamper.egg-link (link to .)
+[1.573s] Installing twist_stamper script to /home/argo/Downloads/robot_ws/install/twist_stamper/lib/twist_stamper
+[1.573s] Installing twist_unstamper script to /home/argo/Downloads/robot_ws/install/twist_stamper/lib/twist_stamper
+[1.573s] 
+[1.573s] Installed /home/argo/Downloads/robot_ws/build/twist_stamper
+[1.573s] running symlink_data
+[1.610s] Invoked command in '/home/argo/Downloads/robot_ws/build/twist_stamper' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/argo/Downloads/robot_ws/build/twist_stamper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/argo/Downloads/robot_ws/install/twist_stamper/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/argo/Downloads/robot_ws/build/twist_stamper/build --no-deps symlink_data
